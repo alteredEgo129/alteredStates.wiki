@@ -1,4 +1,4 @@
-* Reference
-* Tutorials
-* Documentation
-[[Application Reference link|Reference]] 
+
+* [[Application Reference link|Reference]] 
+* [[Tutorials link|Tutorials]] 
+* [[Documentation link|Documentation]] 
